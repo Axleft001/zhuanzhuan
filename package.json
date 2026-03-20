@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@vue/babel-helper-vue-transform-on": "^2.0.1",
+    "@vue/babel-plugin-jsx": "^2.0.1",
+    "@vue/babel-plugin-resolve-type": "^2.0.1",
+    "acorn": "^8.16.0"
+  }
+}
